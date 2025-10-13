@@ -47,6 +47,8 @@ class PotionsCraft:
       self.prices = json.load(file)
     with open('hist_prices.json', 'r') as file:
       self.hist_prices = json.load(file)
+    with open('spe.json', 'r') as file:
+      self.spe = json.load(file)
 
     self.potion = None
 
@@ -100,6 +102,12 @@ class PotionsCraft:
           ui.label('Rentabilité: ').classes('text-xl')
           self.rentability = ui.label().classes('text-xl')
           ui.label('% (with selling tax)').classes('text-xl')
+        with ui.row().classes('items-center gap-2'):
+          ui.label('Focus cost: ').classes('text-xl')
+          self.focus_cost_show = ui.label().classes('text-xl')
+          ui.label(' ').classes('w-16')
+          ui.label('Argent par focus: ').classes('text-xl')
+          self.benef_foca = ui.label().classes('text-xl')
 
         self.plot_col = ui.column()
         self.plot_ui_prices = None
@@ -204,6 +212,11 @@ class PotionsCraft:
       craft_price += ressource_price * count if ressource.artifact else ressource_price * count * return_rate_multiplicator
     return round((craft_price + self.craft_fee_potion() ) / amount)
 
+  def focus_cost(self):
+    tot_spe = sum(self.spe.values())
+    base_focus_cost = int(self.potion['craftingrequirements']['@craftingfocus'])
+    return round(base_focus_cost / 2**((self.spe['MASTERY']*30 + tot_spe*18 + self.spe[self.potion['@uniquename'][3:]]*250) / 10000))
+
   def craft_fee_potion(self):
     material_amount = sum([ ressource.amount for ressource in self.ressources_inputs if not ressource.artifact])
     return round((self.usage_fee_input.value/1000) * (45 * material_amount))
@@ -217,6 +230,10 @@ class PotionsCraft:
     craft_price = self.craft_price()
     self.potion_craft_cost.set_text(craft_price)
     self.rentability.set_text(round((int(self.price_input_potion.value)*(1-int(self.selling_tax_input.value)/100) / craft_price - 1) * 100))
+    self.focus_cost_show.set_text(self.focus_cost())
+    self.benef_foca.set_text(round((int(self.price_input_potion.value)*(1-int(self.selling_tax_input.value)/100) - craft_price)/self.focus_cost()))
+    self.focus_cost_show.update()
+    self.benef_foca.update()
     self.craft_tax_price.update()
     self.potion_craft_cost.update()
     self.rentability.update()
