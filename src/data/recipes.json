@@ -1,0 +1,5633 @@
+{
+ "updated": "2026-11-03",
+ "recipes": [
+  {
+   "id": "T3_POTION_ACID",
+   "base": "T3_POTION_ACID",
+   "family": "POTION_ACID",
+   "tier": 3,
+   "enchant": 0,
+   "amount": 10,
+   "focus": 56,
+   "ingredients": [
+    {
+     "id": "T3_ALCHEMY_RARE_DIREBEAR",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T3_COMFREY",
+     "count": 16,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T3_POTION_ACID@1",
+   "base": "T3_POTION_ACID",
+   "family": "POTION_ACID",
+   "tier": 3,
+   "enchant": 1,
+   "amount": 10,
+   "focus": 78,
+   "ingredients": [
+    {
+     "id": "T3_ALCHEMY_RARE_DIREBEAR",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T3_COMFREY",
+     "count": 16,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL1",
+     "count": 10,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T3_POTION_ACID@2",
+   "base": "T3_POTION_ACID",
+   "family": "POTION_ACID",
+   "tier": 3,
+   "enchant": 2,
+   "amount": 10,
+   "focus": 123,
+   "ingredients": [
+    {
+     "id": "T3_ALCHEMY_RARE_DIREBEAR",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T3_COMFREY",
+     "count": 16,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL2",
+     "count": 10,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T3_POTION_ACID@3",
+   "base": "T3_POTION_ACID",
+   "family": "POTION_ACID",
+   "tier": 3,
+   "enchant": 3,
+   "amount": 10,
+   "focus": 256,
+   "ingredients": [
+    {
+     "id": "T3_ALCHEMY_RARE_DIREBEAR",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T3_COMFREY",
+     "count": 16,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL3",
+     "count": 10,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T5_POTION_ACID",
+   "base": "T5_POTION_ACID",
+   "family": "POTION_ACID",
+   "tier": 5,
+   "enchant": 0,
+   "amount": 10,
+   "focus": 294,
+   "ingredients": [
+    {
+     "id": "T5_ALCHEMY_RARE_DIREBEAR",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T5_TEASEL",
+     "count": 48,
+     "artifact": false
+    },
+    {
+     "id": "T4_BURDOCK",
+     "count": 24,
+     "artifact": false
+    },
+    {
+     "id": "T4_MILK",
+     "count": 12,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T5_POTION_ACID@1",
+   "base": "T5_POTION_ACID",
+   "family": "POTION_ACID",
+   "tier": 5,
+   "enchant": 1,
+   "amount": 10,
+   "focus": 361,
+   "ingredients": [
+    {
+     "id": "T5_ALCHEMY_RARE_DIREBEAR",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T5_TEASEL",
+     "count": 48,
+     "artifact": false
+    },
+    {
+     "id": "T4_BURDOCK",
+     "count": 24,
+     "artifact": false
+    },
+    {
+     "id": "T4_MILK",
+     "count": 12,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL1",
+     "count": 30,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T5_POTION_ACID@2",
+   "base": "T5_POTION_ACID",
+   "family": "POTION_ACID",
+   "tier": 5,
+   "enchant": 2,
+   "amount": 10,
+   "focus": 494,
+   "ingredients": [
+    {
+     "id": "T5_ALCHEMY_RARE_DIREBEAR",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T5_TEASEL",
+     "count": 48,
+     "artifact": false
+    },
+    {
+     "id": "T4_BURDOCK",
+     "count": 24,
+     "artifact": false
+    },
+    {
+     "id": "T4_MILK",
+     "count": 12,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL2",
+     "count": 30,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T5_POTION_ACID@3",
+   "base": "T5_POTION_ACID",
+   "family": "POTION_ACID",
+   "tier": 5,
+   "enchant": 3,
+   "amount": 10,
+   "focus": 895,
+   "ingredients": [
+    {
+     "id": "T5_ALCHEMY_RARE_DIREBEAR",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T5_TEASEL",
+     "count": 48,
+     "artifact": false
+    },
+    {
+     "id": "T4_BURDOCK",
+     "count": 24,
+     "artifact": false
+    },
+    {
+     "id": "T4_MILK",
+     "count": 12,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL3",
+     "count": 30,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T7_POTION_ACID",
+   "base": "T7_POTION_ACID",
+   "family": "POTION_ACID",
+   "tier": 7,
+   "enchant": 0,
+   "amount": 10,
+   "focus": 1296,
+   "ingredients": [
+    {
+     "id": "T7_ALCHEMY_RARE_DIREBEAR",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T7_MULLEIN",
+     "count": 144,
+     "artifact": false
+    },
+    {
+     "id": "T6_FOXGLOVE",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T6_ALCOHOL",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T6_MILK",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T7_ALCOHOL",
+     "count": 36,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T7_POTION_ACID@1",
+   "base": "T7_POTION_ACID",
+   "family": "POTION_ACID",
+   "tier": 7,
+   "enchant": 1,
+   "amount": 10,
+   "focus": 1496,
+   "ingredients": [
+    {
+     "id": "T7_ALCHEMY_RARE_DIREBEAR",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T7_MULLEIN",
+     "count": 144,
+     "artifact": false
+    },
+    {
+     "id": "T6_FOXGLOVE",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T6_ALCOHOL",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T6_MILK",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T7_ALCOHOL",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL1",
+     "count": 90,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T7_POTION_ACID@2",
+   "base": "T7_POTION_ACID",
+   "family": "POTION_ACID",
+   "tier": 7,
+   "enchant": 2,
+   "amount": 10,
+   "focus": 1896,
+   "ingredients": [
+    {
+     "id": "T7_ALCHEMY_RARE_DIREBEAR",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T7_MULLEIN",
+     "count": 144,
+     "artifact": false
+    },
+    {
+     "id": "T6_FOXGLOVE",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T6_ALCOHOL",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T6_MILK",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T7_ALCOHOL",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL2",
+     "count": 90,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T7_POTION_ACID@3",
+   "base": "T7_POTION_ACID",
+   "family": "POTION_ACID",
+   "tier": 7,
+   "enchant": 3,
+   "amount": 10,
+   "focus": 3097,
+   "ingredients": [
+    {
+     "id": "T7_ALCHEMY_RARE_DIREBEAR",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T7_MULLEIN",
+     "count": 144,
+     "artifact": false
+    },
+    {
+     "id": "T6_FOXGLOVE",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T6_ALCOHOL",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T6_MILK",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T7_ALCOHOL",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL3",
+     "count": 90,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T4_POTION_BERSERK",
+   "base": "T4_POTION_BERSERK",
+   "family": "POTION_BERSERK",
+   "tier": 4,
+   "enchant": 0,
+   "amount": 10,
+   "focus": 56,
+   "ingredients": [
+    {
+     "id": "T3_ALCHEMY_RARE_WEREWOLF",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T4_BURDOCK",
+     "count": 16,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T4_POTION_BERSERK@1",
+   "base": "T4_POTION_BERSERK",
+   "family": "POTION_BERSERK",
+   "tier": 4,
+   "enchant": 1,
+   "amount": 10,
+   "focus": 78,
+   "ingredients": [
+    {
+     "id": "T3_ALCHEMY_RARE_WEREWOLF",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T4_BURDOCK",
+     "count": 16,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL1",
+     "count": 10,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T4_POTION_BERSERK@2",
+   "base": "T4_POTION_BERSERK",
+   "family": "POTION_BERSERK",
+   "tier": 4,
+   "enchant": 2,
+   "amount": 10,
+   "focus": 123,
+   "ingredients": [
+    {
+     "id": "T3_ALCHEMY_RARE_WEREWOLF",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T4_BURDOCK",
+     "count": 16,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL2",
+     "count": 10,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T4_POTION_BERSERK@3",
+   "base": "T4_POTION_BERSERK",
+   "family": "POTION_BERSERK",
+   "tier": 4,
+   "enchant": 3,
+   "amount": 10,
+   "focus": 256,
+   "ingredients": [
+    {
+     "id": "T3_ALCHEMY_RARE_WEREWOLF",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T4_BURDOCK",
+     "count": 16,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL3",
+     "count": 10,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T6_POTION_BERSERK",
+   "base": "T6_POTION_BERSERK",
+   "family": "POTION_BERSERK",
+   "tier": 6,
+   "enchant": 0,
+   "amount": 10,
+   "focus": 298,
+   "ingredients": [
+    {
+     "id": "T5_ALCHEMY_RARE_WEREWOLF",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T6_FOXGLOVE",
+     "count": 48,
+     "artifact": false
+    },
+    {
+     "id": "T2_AGARIC",
+     "count": 24,
+     "artifact": false
+    },
+    {
+     "id": "T6_ALCOHOL",
+     "count": 12,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T6_POTION_BERSERK@1",
+   "base": "T6_POTION_BERSERK",
+   "family": "POTION_BERSERK",
+   "tier": 6,
+   "enchant": 1,
+   "amount": 10,
+   "focus": 365,
+   "ingredients": [
+    {
+     "id": "T5_ALCHEMY_RARE_WEREWOLF",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T6_FOXGLOVE",
+     "count": 48,
+     "artifact": false
+    },
+    {
+     "id": "T2_AGARIC",
+     "count": 24,
+     "artifact": false
+    },
+    {
+     "id": "T6_ALCOHOL",
+     "count": 12,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL1",
+     "count": 30,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T6_POTION_BERSERK@2",
+   "base": "T6_POTION_BERSERK",
+   "family": "POTION_BERSERK",
+   "tier": 6,
+   "enchant": 2,
+   "amount": 10,
+   "focus": 498,
+   "ingredients": [
+    {
+     "id": "T5_ALCHEMY_RARE_WEREWOLF",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T6_FOXGLOVE",
+     "count": 48,
+     "artifact": false
+    },
+    {
+     "id": "T2_AGARIC",
+     "count": 24,
+     "artifact": false
+    },
+    {
+     "id": "T6_ALCOHOL",
+     "count": 12,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL2",
+     "count": 30,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T6_POTION_BERSERK@3",
+   "base": "T6_POTION_BERSERK",
+   "family": "POTION_BERSERK",
+   "tier": 6,
+   "enchant": 3,
+   "amount": 10,
+   "focus": 898,
+   "ingredients": [
+    {
+     "id": "T5_ALCHEMY_RARE_WEREWOLF",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T6_FOXGLOVE",
+     "count": 48,
+     "artifact": false
+    },
+    {
+     "id": "T2_AGARIC",
+     "count": 24,
+     "artifact": false
+    },
+    {
+     "id": "T6_ALCOHOL",
+     "count": 12,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL3",
+     "count": 30,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T8_POTION_BERSERK",
+   "base": "T8_POTION_BERSERK",
+   "family": "POTION_BERSERK",
+   "tier": 8,
+   "enchant": 0,
+   "amount": 10,
+   "focus": 1307,
+   "ingredients": [
+    {
+     "id": "T7_ALCHEMY_RARE_WEREWOLF",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T8_YARROW",
+     "count": 144,
+     "artifact": false
+    },
+    {
+     "id": "T3_COMFREY",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T6_ALCOHOL",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T7_ALCOHOL",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T8_ALCOHOL",
+     "count": 36,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T8_POTION_BERSERK@1",
+   "base": "T8_POTION_BERSERK",
+   "family": "POTION_BERSERK",
+   "tier": 8,
+   "enchant": 1,
+   "amount": 10,
+   "focus": 1507,
+   "ingredients": [
+    {
+     "id": "T7_ALCHEMY_RARE_WEREWOLF",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T8_YARROW",
+     "count": 144,
+     "artifact": false
+    },
+    {
+     "id": "T3_COMFREY",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T6_ALCOHOL",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T7_ALCOHOL",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T8_ALCOHOL",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL1",
+     "count": 90,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T8_POTION_BERSERK@2",
+   "base": "T8_POTION_BERSERK",
+   "family": "POTION_BERSERK",
+   "tier": 8,
+   "enchant": 2,
+   "amount": 10,
+   "focus": 1908,
+   "ingredients": [
+    {
+     "id": "T7_ALCHEMY_RARE_WEREWOLF",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T8_YARROW",
+     "count": 144,
+     "artifact": false
+    },
+    {
+     "id": "T3_COMFREY",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T6_ALCOHOL",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T7_ALCOHOL",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T8_ALCOHOL",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL2",
+     "count": 90,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T8_POTION_BERSERK@3",
+   "base": "T8_POTION_BERSERK",
+   "family": "POTION_BERSERK",
+   "tier": 8,
+   "enchant": 3,
+   "amount": 10,
+   "focus": 3108,
+   "ingredients": [
+    {
+     "id": "T7_ALCHEMY_RARE_WEREWOLF",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T8_YARROW",
+     "count": 144,
+     "artifact": false
+    },
+    {
+     "id": "T3_COMFREY",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T6_ALCOHOL",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T7_ALCOHOL",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T8_ALCOHOL",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL3",
+     "count": 90,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T8_POTION_CLEANSE",
+   "base": "T8_POTION_CLEANSE",
+   "family": "POTION_CLEANSE",
+   "tier": 8,
+   "enchant": 0,
+   "amount": 5,
+   "focus": 1272,
+   "ingredients": [
+    {
+     "id": "T8_YARROW",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T7_MULLEIN",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T5_TEASEL",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T8_MILK",
+     "count": 18,
+     "artifact": false
+    },
+    {
+     "id": "T8_ALCOHOL",
+     "count": 18,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T8_POTION_CLEANSE@1",
+   "base": "T8_POTION_CLEANSE",
+   "family": "POTION_CLEANSE",
+   "tier": 8,
+   "enchant": 1,
+   "amount": 5,
+   "focus": 1472,
+   "ingredients": [
+    {
+     "id": "T8_YARROW",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T7_MULLEIN",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T5_TEASEL",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T8_MILK",
+     "count": 18,
+     "artifact": false
+    },
+    {
+     "id": "T8_ALCOHOL",
+     "count": 18,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL1",
+     "count": 45,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T8_POTION_CLEANSE@2",
+   "base": "T8_POTION_CLEANSE",
+   "family": "POTION_CLEANSE",
+   "tier": 8,
+   "enchant": 2,
+   "amount": 5,
+   "focus": 1873,
+   "ingredients": [
+    {
+     "id": "T8_YARROW",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T7_MULLEIN",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T5_TEASEL",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T8_MILK",
+     "count": 18,
+     "artifact": false
+    },
+    {
+     "id": "T8_ALCOHOL",
+     "count": 18,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL2",
+     "count": 45,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T8_POTION_CLEANSE@3",
+   "base": "T8_POTION_CLEANSE",
+   "family": "POTION_CLEANSE",
+   "tier": 8,
+   "enchant": 3,
+   "amount": 5,
+   "focus": 3073,
+   "ingredients": [
+    {
+     "id": "T8_YARROW",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T7_MULLEIN",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T5_TEASEL",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T8_MILK",
+     "count": 18,
+     "artifact": false
+    },
+    {
+     "id": "T8_ALCOHOL",
+     "count": 18,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL3",
+     "count": 45,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T3_POTION_CLEANSE2",
+   "base": "T3_POTION_CLEANSE2",
+   "family": "POTION_CLEANSE2",
+   "tier": 3,
+   "enchant": 0,
+   "amount": 10,
+   "focus": 56,
+   "ingredients": [
+    {
+     "id": "T3_ALCHEMY_RARE_ENT",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T3_COMFREY",
+     "count": 16,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T3_POTION_CLEANSE2@1",
+   "base": "T3_POTION_CLEANSE2",
+   "family": "POTION_CLEANSE2",
+   "tier": 3,
+   "enchant": 1,
+   "amount": 10,
+   "focus": 78,
+   "ingredients": [
+    {
+     "id": "T3_ALCHEMY_RARE_ENT",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T3_COMFREY",
+     "count": 16,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL1",
+     "count": 10,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T3_POTION_CLEANSE2@2",
+   "base": "T3_POTION_CLEANSE2",
+   "family": "POTION_CLEANSE2",
+   "tier": 3,
+   "enchant": 2,
+   "amount": 10,
+   "focus": 123,
+   "ingredients": [
+    {
+     "id": "T3_ALCHEMY_RARE_ENT",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T3_COMFREY",
+     "count": 16,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL2",
+     "count": 10,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T3_POTION_CLEANSE2@3",
+   "base": "T3_POTION_CLEANSE2",
+   "family": "POTION_CLEANSE2",
+   "tier": 3,
+   "enchant": 3,
+   "amount": 10,
+   "focus": 256,
+   "ingredients": [
+    {
+     "id": "T3_ALCHEMY_RARE_ENT",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T3_COMFREY",
+     "count": 16,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL3",
+     "count": 10,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T5_POTION_CLEANSE2",
+   "base": "T5_POTION_CLEANSE2",
+   "family": "POTION_CLEANSE2",
+   "tier": 5,
+   "enchant": 0,
+   "amount": 10,
+   "focus": 298,
+   "ingredients": [
+    {
+     "id": "T5_ALCHEMY_RARE_ENT",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T5_TEASEL",
+     "count": 48,
+     "artifact": false
+    },
+    {
+     "id": "T3_COMFREY",
+     "count": 24,
+     "artifact": false
+    },
+    {
+     "id": "T4_BUTTER",
+     "count": 12,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T5_POTION_CLEANSE2@1",
+   "base": "T5_POTION_CLEANSE2",
+   "family": "POTION_CLEANSE2",
+   "tier": 5,
+   "enchant": 1,
+   "amount": 10,
+   "focus": 365,
+   "ingredients": [
+    {
+     "id": "T5_ALCHEMY_RARE_ENT",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T5_TEASEL",
+     "count": 48,
+     "artifact": false
+    },
+    {
+     "id": "T3_COMFREY",
+     "count": 24,
+     "artifact": false
+    },
+    {
+     "id": "T4_BUTTER",
+     "count": 12,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL1",
+     "count": 30,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T5_POTION_CLEANSE2@2",
+   "base": "T5_POTION_CLEANSE2",
+   "family": "POTION_CLEANSE2",
+   "tier": 5,
+   "enchant": 2,
+   "amount": 10,
+   "focus": 498,
+   "ingredients": [
+    {
+     "id": "T5_ALCHEMY_RARE_ENT",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T5_TEASEL",
+     "count": 48,
+     "artifact": false
+    },
+    {
+     "id": "T3_COMFREY",
+     "count": 24,
+     "artifact": false
+    },
+    {
+     "id": "T4_BUTTER",
+     "count": 12,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL2",
+     "count": 30,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T5_POTION_CLEANSE2@3",
+   "base": "T5_POTION_CLEANSE2",
+   "family": "POTION_CLEANSE2",
+   "tier": 5,
+   "enchant": 3,
+   "amount": 10,
+   "focus": 898,
+   "ingredients": [
+    {
+     "id": "T5_ALCHEMY_RARE_ENT",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T5_TEASEL",
+     "count": 48,
+     "artifact": false
+    },
+    {
+     "id": "T3_COMFREY",
+     "count": 24,
+     "artifact": false
+    },
+    {
+     "id": "T4_BUTTER",
+     "count": 12,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL3",
+     "count": 30,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T7_POTION_CLEANSE2",
+   "base": "T7_POTION_CLEANSE2",
+   "family": "POTION_CLEANSE2",
+   "tier": 7,
+   "enchant": 0,
+   "amount": 10,
+   "focus": 1283,
+   "ingredients": [
+    {
+     "id": "T7_ALCHEMY_RARE_ENT",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T7_MULLEIN",
+     "count": 144,
+     "artifact": false
+    },
+    {
+     "id": "T4_BURDOCK",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T3_COMFREY",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T6_BUTTER",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T7_ALCOHOL",
+     "count": 36,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T7_POTION_CLEANSE2@1",
+   "base": "T7_POTION_CLEANSE2",
+   "family": "POTION_CLEANSE2",
+   "tier": 7,
+   "enchant": 1,
+   "amount": 10,
+   "focus": 1484,
+   "ingredients": [
+    {
+     "id": "T7_ALCHEMY_RARE_ENT",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T7_MULLEIN",
+     "count": 144,
+     "artifact": false
+    },
+    {
+     "id": "T4_BURDOCK",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T3_COMFREY",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T6_BUTTER",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T7_ALCOHOL",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL1",
+     "count": 90,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T7_POTION_CLEANSE2@2",
+   "base": "T7_POTION_CLEANSE2",
+   "family": "POTION_CLEANSE2",
+   "tier": 7,
+   "enchant": 2,
+   "amount": 10,
+   "focus": 1884,
+   "ingredients": [
+    {
+     "id": "T7_ALCHEMY_RARE_ENT",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T7_MULLEIN",
+     "count": 144,
+     "artifact": false
+    },
+    {
+     "id": "T4_BURDOCK",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T3_COMFREY",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T6_BUTTER",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T7_ALCOHOL",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL2",
+     "count": 90,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T7_POTION_CLEANSE2@3",
+   "base": "T7_POTION_CLEANSE2",
+   "family": "POTION_CLEANSE2",
+   "tier": 7,
+   "enchant": 3,
+   "amount": 10,
+   "focus": 3085,
+   "ingredients": [
+    {
+     "id": "T7_ALCHEMY_RARE_ENT",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T7_MULLEIN",
+     "count": 144,
+     "artifact": false
+    },
+    {
+     "id": "T4_BURDOCK",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T3_COMFREY",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T6_BUTTER",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T7_ALCOHOL",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL3",
+     "count": 90,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T4_POTION_COOLDOWN",
+   "base": "T4_POTION_COOLDOWN",
+   "family": "POTION_COOLDOWN",
+   "tier": 4,
+   "enchant": 0,
+   "amount": 5,
+   "focus": 84,
+   "ingredients": [
+    {
+     "id": "T4_BURDOCK",
+     "count": 8,
+     "artifact": false
+    },
+    {
+     "id": "T3_COMFREY",
+     "count": 4,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T4_POTION_COOLDOWN@1",
+   "base": "T4_POTION_COOLDOWN",
+   "family": "POTION_COOLDOWN",
+   "tier": 4,
+   "enchant": 1,
+   "amount": 5,
+   "focus": 106,
+   "ingredients": [
+    {
+     "id": "T4_BURDOCK",
+     "count": 8,
+     "artifact": false
+    },
+    {
+     "id": "T3_COMFREY",
+     "count": 4,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL1",
+     "count": 5,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T4_POTION_COOLDOWN@2",
+   "base": "T4_POTION_COOLDOWN",
+   "family": "POTION_COOLDOWN",
+   "tier": 4,
+   "enchant": 2,
+   "amount": 5,
+   "focus": 151,
+   "ingredients": [
+    {
+     "id": "T4_BURDOCK",
+     "count": 8,
+     "artifact": false
+    },
+    {
+     "id": "T3_COMFREY",
+     "count": 4,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL2",
+     "count": 5,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T4_POTION_COOLDOWN@3",
+   "base": "T4_POTION_COOLDOWN",
+   "family": "POTION_COOLDOWN",
+   "tier": 4,
+   "enchant": 3,
+   "amount": 5,
+   "focus": 284,
+   "ingredients": [
+    {
+     "id": "T4_BURDOCK",
+     "count": 8,
+     "artifact": false
+    },
+    {
+     "id": "T3_COMFREY",
+     "count": 4,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL3",
+     "count": 5,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T6_POTION_COOLDOWN",
+   "base": "T6_POTION_COOLDOWN",
+   "family": "POTION_COOLDOWN",
+   "tier": 6,
+   "enchant": 0,
+   "amount": 5,
+   "focus": 378,
+   "ingredients": [
+    {
+     "id": "T6_FOXGLOVE",
+     "count": 24,
+     "artifact": false
+    },
+    {
+     "id": "T5_TEASEL",
+     "count": 12,
+     "artifact": false
+    },
+    {
+     "id": "T3_COMFREY",
+     "count": 12,
+     "artifact": false
+    },
+    {
+     "id": "T6_MILK",
+     "count": 6,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T6_POTION_COOLDOWN@1",
+   "base": "T6_POTION_COOLDOWN",
+   "family": "POTION_COOLDOWN",
+   "tier": 6,
+   "enchant": 1,
+   "amount": 5,
+   "focus": 445,
+   "ingredients": [
+    {
+     "id": "T6_FOXGLOVE",
+     "count": 24,
+     "artifact": false
+    },
+    {
+     "id": "T5_TEASEL",
+     "count": 12,
+     "artifact": false
+    },
+    {
+     "id": "T3_COMFREY",
+     "count": 12,
+     "artifact": false
+    },
+    {
+     "id": "T6_MILK",
+     "count": 6,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL1",
+     "count": 15,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T6_POTION_COOLDOWN@2",
+   "base": "T6_POTION_COOLDOWN",
+   "family": "POTION_COOLDOWN",
+   "tier": 6,
+   "enchant": 2,
+   "amount": 5,
+   "focus": 578,
+   "ingredients": [
+    {
+     "id": "T6_FOXGLOVE",
+     "count": 24,
+     "artifact": false
+    },
+    {
+     "id": "T5_TEASEL",
+     "count": 12,
+     "artifact": false
+    },
+    {
+     "id": "T3_COMFREY",
+     "count": 12,
+     "artifact": false
+    },
+    {
+     "id": "T6_MILK",
+     "count": 6,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL2",
+     "count": 15,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T6_POTION_COOLDOWN@3",
+   "base": "T6_POTION_COOLDOWN",
+   "family": "POTION_COOLDOWN",
+   "tier": 6,
+   "enchant": 3,
+   "amount": 5,
+   "focus": 979,
+   "ingredients": [
+    {
+     "id": "T6_FOXGLOVE",
+     "count": 24,
+     "artifact": false
+    },
+    {
+     "id": "T5_TEASEL",
+     "count": 12,
+     "artifact": false
+    },
+    {
+     "id": "T3_COMFREY",
+     "count": 12,
+     "artifact": false
+    },
+    {
+     "id": "T6_MILK",
+     "count": 6,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL3",
+     "count": 15,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T8_POTION_COOLDOWN",
+   "base": "T8_POTION_COOLDOWN",
+   "family": "POTION_COOLDOWN",
+   "tier": 8,
+   "enchant": 0,
+   "amount": 5,
+   "focus": 1272,
+   "ingredients": [
+    {
+     "id": "T8_YARROW",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T7_MULLEIN",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T5_TEASEL",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T8_MILK",
+     "count": 18,
+     "artifact": false
+    },
+    {
+     "id": "T8_ALCOHOL",
+     "count": 18,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T8_POTION_COOLDOWN@1",
+   "base": "T8_POTION_COOLDOWN",
+   "family": "POTION_COOLDOWN",
+   "tier": 8,
+   "enchant": 1,
+   "amount": 5,
+   "focus": 1472,
+   "ingredients": [
+    {
+     "id": "T8_YARROW",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T7_MULLEIN",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T5_TEASEL",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T8_MILK",
+     "count": 18,
+     "artifact": false
+    },
+    {
+     "id": "T8_ALCOHOL",
+     "count": 18,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL1",
+     "count": 45,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T8_POTION_COOLDOWN@2",
+   "base": "T8_POTION_COOLDOWN",
+   "family": "POTION_COOLDOWN",
+   "tier": 8,
+   "enchant": 2,
+   "amount": 5,
+   "focus": 1873,
+   "ingredients": [
+    {
+     "id": "T8_YARROW",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T7_MULLEIN",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T5_TEASEL",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T8_MILK",
+     "count": 18,
+     "artifact": false
+    },
+    {
+     "id": "T8_ALCOHOL",
+     "count": 18,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL2",
+     "count": 45,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T8_POTION_COOLDOWN@3",
+   "base": "T8_POTION_COOLDOWN",
+   "family": "POTION_COOLDOWN",
+   "tier": 8,
+   "enchant": 3,
+   "amount": 5,
+   "focus": 3073,
+   "ingredients": [
+    {
+     "id": "T8_YARROW",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T7_MULLEIN",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T5_TEASEL",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T8_MILK",
+     "count": 18,
+     "artifact": false
+    },
+    {
+     "id": "T8_ALCOHOL",
+     "count": 18,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL3",
+     "count": 45,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T2_POTION_ENERGY",
+   "base": "T2_POTION_ENERGY",
+   "family": "POTION_ENERGY",
+   "tier": 2,
+   "enchant": 0,
+   "amount": 5,
+   "focus": 56,
+   "ingredients": [
+    {
+     "id": "T2_AGARIC",
+     "count": 8,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T2_POTION_ENERGY@1",
+   "base": "T2_POTION_ENERGY",
+   "family": "POTION_ENERGY",
+   "tier": 2,
+   "enchant": 1,
+   "amount": 5,
+   "focus": 78,
+   "ingredients": [
+    {
+     "id": "T2_AGARIC",
+     "count": 8,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL1",
+     "count": 5,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T2_POTION_ENERGY@2",
+   "base": "T2_POTION_ENERGY",
+   "family": "POTION_ENERGY",
+   "tier": 2,
+   "enchant": 2,
+   "amount": 5,
+   "focus": 123,
+   "ingredients": [
+    {
+     "id": "T2_AGARIC",
+     "count": 8,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL2",
+     "count": 5,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T2_POTION_ENERGY@3",
+   "base": "T2_POTION_ENERGY",
+   "family": "POTION_ENERGY",
+   "tier": 2,
+   "enchant": 3,
+   "amount": 5,
+   "focus": 256,
+   "ingredients": [
+    {
+     "id": "T2_AGARIC",
+     "count": 8,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL3",
+     "count": 5,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T4_POTION_ENERGY",
+   "base": "T4_POTION_ENERGY",
+   "family": "POTION_ENERGY",
+   "tier": 4,
+   "enchant": 0,
+   "amount": 5,
+   "focus": 210,
+   "ingredients": [
+    {
+     "id": "T4_BURDOCK",
+     "count": 24,
+     "artifact": false
+    },
+    {
+     "id": "T4_MILK",
+     "count": 6,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T4_POTION_ENERGY@1",
+   "base": "T4_POTION_ENERGY",
+   "family": "POTION_ENERGY",
+   "tier": 4,
+   "enchant": 1,
+   "amount": 5,
+   "focus": 277,
+   "ingredients": [
+    {
+     "id": "T4_BURDOCK",
+     "count": 24,
+     "artifact": false
+    },
+    {
+     "id": "T4_MILK",
+     "count": 6,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL1",
+     "count": 15,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T4_POTION_ENERGY@2",
+   "base": "T4_POTION_ENERGY",
+   "family": "POTION_ENERGY",
+   "tier": 4,
+   "enchant": 2,
+   "amount": 5,
+   "focus": 411,
+   "ingredients": [
+    {
+     "id": "T4_BURDOCK",
+     "count": 24,
+     "artifact": false
+    },
+    {
+     "id": "T4_MILK",
+     "count": 6,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL2",
+     "count": 15,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T4_POTION_ENERGY@3",
+   "base": "T4_POTION_ENERGY",
+   "family": "POTION_ENERGY",
+   "tier": 4,
+   "enchant": 3,
+   "amount": 5,
+   "focus": 811,
+   "ingredients": [
+    {
+     "id": "T4_BURDOCK",
+     "count": 24,
+     "artifact": false
+    },
+    {
+     "id": "T4_MILK",
+     "count": 6,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL3",
+     "count": 15,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T6_POTION_ENERGY",
+   "base": "T6_POTION_ENERGY",
+   "family": "POTION_ENERGY",
+   "tier": 6,
+   "enchant": 0,
+   "amount": 5,
+   "focus": 768,
+   "ingredients": [
+    {
+     "id": "T6_FOXGLOVE",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T6_MILK",
+     "count": 18,
+     "artifact": false
+    },
+    {
+     "id": "T6_ALCOHOL",
+     "count": 18,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T6_POTION_ENERGY@1",
+   "base": "T6_POTION_ENERGY",
+   "family": "POTION_ENERGY",
+   "tier": 6,
+   "enchant": 1,
+   "amount": 5,
+   "focus": 968,
+   "ingredients": [
+    {
+     "id": "T6_FOXGLOVE",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T6_MILK",
+     "count": 18,
+     "artifact": false
+    },
+    {
+     "id": "T6_ALCOHOL",
+     "count": 18,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL1",
+     "count": 45,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T6_POTION_ENERGY@2",
+   "base": "T6_POTION_ENERGY",
+   "family": "POTION_ENERGY",
+   "tier": 6,
+   "enchant": 2,
+   "amount": 5,
+   "focus": 1369,
+   "ingredients": [
+    {
+     "id": "T6_FOXGLOVE",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T6_MILK",
+     "count": 18,
+     "artifact": false
+    },
+    {
+     "id": "T6_ALCOHOL",
+     "count": 18,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL2",
+     "count": 45,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T6_POTION_ENERGY@3",
+   "base": "T6_POTION_ENERGY",
+   "family": "POTION_ENERGY",
+   "tier": 6,
+   "enchant": 3,
+   "amount": 5,
+   "focus": 2570,
+   "ingredients": [
+    {
+     "id": "T6_FOXGLOVE",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T6_MILK",
+     "count": 18,
+     "artifact": false
+    },
+    {
+     "id": "T6_ALCOHOL",
+     "count": 18,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL3",
+     "count": 45,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T4_POTION_GATHER",
+   "base": "T4_POTION_GATHER",
+   "family": "POTION_GATHER",
+   "tier": 4,
+   "enchant": 0,
+   "amount": 10,
+   "focus": 61,
+   "ingredients": [
+    {
+     "id": "T3_ALCHEMY_RARE_ELEMENTAL",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T4_BUTTER",
+     "count": 16,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T4_POTION_GATHER@1",
+   "base": "T4_POTION_GATHER",
+   "family": "POTION_GATHER",
+   "tier": 4,
+   "enchant": 1,
+   "amount": 10,
+   "focus": 84,
+   "ingredients": [
+    {
+     "id": "T3_ALCHEMY_RARE_ELEMENTAL",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T4_BUTTER",
+     "count": 16,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL1",
+     "count": 10,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T4_POTION_GATHER@2",
+   "base": "T4_POTION_GATHER",
+   "family": "POTION_GATHER",
+   "tier": 4,
+   "enchant": 2,
+   "amount": 10,
+   "focus": 128,
+   "ingredients": [
+    {
+     "id": "T3_ALCHEMY_RARE_ELEMENTAL",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T4_BUTTER",
+     "count": 16,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL2",
+     "count": 10,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T4_POTION_GATHER@3",
+   "base": "T4_POTION_GATHER",
+   "family": "POTION_GATHER",
+   "tier": 4,
+   "enchant": 3,
+   "amount": 10,
+   "focus": 262,
+   "ingredients": [
+    {
+     "id": "T3_ALCHEMY_RARE_ELEMENTAL",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T4_BUTTER",
+     "count": 16,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL3",
+     "count": 10,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T6_POTION_GATHER",
+   "base": "T6_POTION_GATHER",
+   "family": "POTION_GATHER",
+   "tier": 6,
+   "enchant": 0,
+   "amount": 10,
+   "focus": 310,
+   "ingredients": [
+    {
+     "id": "T5_ALCHEMY_RARE_ELEMENTAL",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T6_BUTTER",
+     "count": 48,
+     "artifact": false
+    },
+    {
+     "id": "T6_FOXGLOVE",
+     "count": 24,
+     "artifact": false
+    },
+    {
+     "id": "T5_TEASEL",
+     "count": 12,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T6_POTION_GATHER@1",
+   "base": "T6_POTION_GATHER",
+   "family": "POTION_GATHER",
+   "tier": 6,
+   "enchant": 1,
+   "amount": 10,
+   "focus": 376,
+   "ingredients": [
+    {
+     "id": "T5_ALCHEMY_RARE_ELEMENTAL",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T6_BUTTER",
+     "count": 48,
+     "artifact": false
+    },
+    {
+     "id": "T6_FOXGLOVE",
+     "count": 24,
+     "artifact": false
+    },
+    {
+     "id": "T5_TEASEL",
+     "count": 12,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL1",
+     "count": 30,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T6_POTION_GATHER@2",
+   "base": "T6_POTION_GATHER",
+   "family": "POTION_GATHER",
+   "tier": 6,
+   "enchant": 2,
+   "amount": 10,
+   "focus": 510,
+   "ingredients": [
+    {
+     "id": "T5_ALCHEMY_RARE_ELEMENTAL",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T6_BUTTER",
+     "count": 48,
+     "artifact": false
+    },
+    {
+     "id": "T6_FOXGLOVE",
+     "count": 24,
+     "artifact": false
+    },
+    {
+     "id": "T5_TEASEL",
+     "count": 12,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL2",
+     "count": 30,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T6_POTION_GATHER@3",
+   "base": "T6_POTION_GATHER",
+   "family": "POTION_GATHER",
+   "tier": 6,
+   "enchant": 3,
+   "amount": 10,
+   "focus": 910,
+   "ingredients": [
+    {
+     "id": "T5_ALCHEMY_RARE_ELEMENTAL",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T6_BUTTER",
+     "count": 48,
+     "artifact": false
+    },
+    {
+     "id": "T6_FOXGLOVE",
+     "count": 24,
+     "artifact": false
+    },
+    {
+     "id": "T5_TEASEL",
+     "count": 12,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL3",
+     "count": 30,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T8_POTION_GATHER",
+   "base": "T8_POTION_GATHER",
+   "family": "POTION_GATHER",
+   "tier": 8,
+   "enchant": 0,
+   "amount": 10,
+   "focus": 1319,
+   "ingredients": [
+    {
+     "id": "T7_ALCHEMY_RARE_ELEMENTAL",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T8_BUTTER",
+     "count": 144,
+     "artifact": false
+    },
+    {
+     "id": "T8_YARROW",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T7_MULLEIN",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T6_FOXGLOVE",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T8_ALCOHOL",
+     "count": 36,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T8_POTION_GATHER@1",
+   "base": "T8_POTION_GATHER",
+   "family": "POTION_GATHER",
+   "tier": 8,
+   "enchant": 1,
+   "amount": 10,
+   "focus": 1520,
+   "ingredients": [
+    {
+     "id": "T7_ALCHEMY_RARE_ELEMENTAL",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T8_BUTTER",
+     "count": 144,
+     "artifact": false
+    },
+    {
+     "id": "T8_YARROW",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T7_MULLEIN",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T6_FOXGLOVE",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T8_ALCOHOL",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL1",
+     "count": 90,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T8_POTION_GATHER@2",
+   "base": "T8_POTION_GATHER",
+   "family": "POTION_GATHER",
+   "tier": 8,
+   "enchant": 2,
+   "amount": 10,
+   "focus": 1920,
+   "ingredients": [
+    {
+     "id": "T7_ALCHEMY_RARE_ELEMENTAL",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T8_BUTTER",
+     "count": 144,
+     "artifact": false
+    },
+    {
+     "id": "T8_YARROW",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T7_MULLEIN",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T6_FOXGLOVE",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T8_ALCOHOL",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL2",
+     "count": 90,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T8_POTION_GATHER@3",
+   "base": "T8_POTION_GATHER",
+   "family": "POTION_GATHER",
+   "tier": 8,
+   "enchant": 3,
+   "amount": 10,
+   "focus": 3121,
+   "ingredients": [
+    {
+     "id": "T7_ALCHEMY_RARE_ELEMENTAL",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T8_BUTTER",
+     "count": 144,
+     "artifact": false
+    },
+    {
+     "id": "T8_YARROW",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T7_MULLEIN",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T6_FOXGLOVE",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T8_ALCOHOL",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL3",
+     "count": 90,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T2_POTION_HEAL",
+   "base": "T2_POTION_HEAL",
+   "family": "POTION_HEAL",
+   "tier": 2,
+   "enchant": 0,
+   "amount": 5,
+   "focus": 56,
+   "ingredients": [
+    {
+     "id": "T2_AGARIC",
+     "count": 8,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T2_POTION_HEAL@1",
+   "base": "T2_POTION_HEAL",
+   "family": "POTION_HEAL",
+   "tier": 2,
+   "enchant": 1,
+   "amount": 5,
+   "focus": 78,
+   "ingredients": [
+    {
+     "id": "T2_AGARIC",
+     "count": 8,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL1",
+     "count": 5,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T2_POTION_HEAL@2",
+   "base": "T2_POTION_HEAL",
+   "family": "POTION_HEAL",
+   "tier": 2,
+   "enchant": 2,
+   "amount": 5,
+   "focus": 123,
+   "ingredients": [
+    {
+     "id": "T2_AGARIC",
+     "count": 8,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL2",
+     "count": 5,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T2_POTION_HEAL@3",
+   "base": "T2_POTION_HEAL",
+   "family": "POTION_HEAL",
+   "tier": 2,
+   "enchant": 3,
+   "amount": 5,
+   "focus": 256,
+   "ingredients": [
+    {
+     "id": "T2_AGARIC",
+     "count": 8,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL3",
+     "count": 5,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T4_POTION_HEAL",
+   "base": "T4_POTION_HEAL",
+   "family": "POTION_HEAL",
+   "tier": 4,
+   "enchant": 0,
+   "amount": 5,
+   "focus": 210,
+   "ingredients": [
+    {
+     "id": "T4_BURDOCK",
+     "count": 24,
+     "artifact": false
+    },
+    {
+     "id": "T3_EGG",
+     "count": 6,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T4_POTION_HEAL@1",
+   "base": "T4_POTION_HEAL",
+   "family": "POTION_HEAL",
+   "tier": 4,
+   "enchant": 1,
+   "amount": 5,
+   "focus": 277,
+   "ingredients": [
+    {
+     "id": "T4_BURDOCK",
+     "count": 24,
+     "artifact": false
+    },
+    {
+     "id": "T3_EGG",
+     "count": 6,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL1",
+     "count": 15,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T4_POTION_HEAL@2",
+   "base": "T4_POTION_HEAL",
+   "family": "POTION_HEAL",
+   "tier": 4,
+   "enchant": 2,
+   "amount": 5,
+   "focus": 411,
+   "ingredients": [
+    {
+     "id": "T4_BURDOCK",
+     "count": 24,
+     "artifact": false
+    },
+    {
+     "id": "T3_EGG",
+     "count": 6,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL2",
+     "count": 15,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T4_POTION_HEAL@3",
+   "base": "T4_POTION_HEAL",
+   "family": "POTION_HEAL",
+   "tier": 4,
+   "enchant": 3,
+   "amount": 5,
+   "focus": 811,
+   "ingredients": [
+    {
+     "id": "T4_BURDOCK",
+     "count": 24,
+     "artifact": false
+    },
+    {
+     "id": "T3_EGG",
+     "count": 6,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL3",
+     "count": 15,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T6_POTION_HEAL",
+   "base": "T6_POTION_HEAL",
+   "family": "POTION_HEAL",
+   "tier": 6,
+   "enchant": 0,
+   "amount": 5,
+   "focus": 768,
+   "ingredients": [
+    {
+     "id": "T6_FOXGLOVE",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T5_EGG",
+     "count": 18,
+     "artifact": false
+    },
+    {
+     "id": "T6_ALCOHOL",
+     "count": 18,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T6_POTION_HEAL@1",
+   "base": "T6_POTION_HEAL",
+   "family": "POTION_HEAL",
+   "tier": 6,
+   "enchant": 1,
+   "amount": 5,
+   "focus": 968,
+   "ingredients": [
+    {
+     "id": "T6_FOXGLOVE",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T5_EGG",
+     "count": 18,
+     "artifact": false
+    },
+    {
+     "id": "T6_ALCOHOL",
+     "count": 18,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL1",
+     "count": 45,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T6_POTION_HEAL@2",
+   "base": "T6_POTION_HEAL",
+   "family": "POTION_HEAL",
+   "tier": 6,
+   "enchant": 2,
+   "amount": 5,
+   "focus": 1369,
+   "ingredients": [
+    {
+     "id": "T6_FOXGLOVE",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T5_EGG",
+     "count": 18,
+     "artifact": false
+    },
+    {
+     "id": "T6_ALCOHOL",
+     "count": 18,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL2",
+     "count": 45,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T6_POTION_HEAL@3",
+   "base": "T6_POTION_HEAL",
+   "family": "POTION_HEAL",
+   "tier": 6,
+   "enchant": 3,
+   "amount": 5,
+   "focus": 2570,
+   "ingredients": [
+    {
+     "id": "T6_FOXGLOVE",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T5_EGG",
+     "count": 18,
+     "artifact": false
+    },
+    {
+     "id": "T6_ALCOHOL",
+     "count": 18,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL3",
+     "count": 45,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T4_POTION_LAVA",
+   "base": "T4_POTION_LAVA",
+   "family": "POTION_LAVA",
+   "tier": 4,
+   "enchant": 0,
+   "amount": 10,
+   "focus": 56,
+   "ingredients": [
+    {
+     "id": "T3_ALCHEMY_RARE_IMP",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T4_MILK",
+     "count": 16,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T4_POTION_LAVA@1",
+   "base": "T4_POTION_LAVA",
+   "family": "POTION_LAVA",
+   "tier": 4,
+   "enchant": 1,
+   "amount": 10,
+   "focus": 78,
+   "ingredients": [
+    {
+     "id": "T3_ALCHEMY_RARE_IMP",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T4_MILK",
+     "count": 16,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL1",
+     "count": 10,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T4_POTION_LAVA@2",
+   "base": "T4_POTION_LAVA",
+   "family": "POTION_LAVA",
+   "tier": 4,
+   "enchant": 2,
+   "amount": 10,
+   "focus": 123,
+   "ingredients": [
+    {
+     "id": "T3_ALCHEMY_RARE_IMP",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T4_MILK",
+     "count": 16,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL2",
+     "count": 10,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T4_POTION_LAVA@3",
+   "base": "T4_POTION_LAVA",
+   "family": "POTION_LAVA",
+   "tier": 4,
+   "enchant": 3,
+   "amount": 10,
+   "focus": 256,
+   "ingredients": [
+    {
+     "id": "T3_ALCHEMY_RARE_IMP",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T4_MILK",
+     "count": 16,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL3",
+     "count": 10,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T6_POTION_LAVA",
+   "base": "T6_POTION_LAVA",
+   "family": "POTION_LAVA",
+   "tier": 6,
+   "enchant": 0,
+   "amount": 10,
+   "focus": 294,
+   "ingredients": [
+    {
+     "id": "T5_ALCHEMY_RARE_IMP",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T6_MILK",
+     "count": 48,
+     "artifact": false
+    },
+    {
+     "id": "T6_FOXGLOVE",
+     "count": 24,
+     "artifact": false
+    },
+    {
+     "id": "T3_EGG",
+     "count": 12,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T6_POTION_LAVA@1",
+   "base": "T6_POTION_LAVA",
+   "family": "POTION_LAVA",
+   "tier": 6,
+   "enchant": 1,
+   "amount": 10,
+   "focus": 361,
+   "ingredients": [
+    {
+     "id": "T5_ALCHEMY_RARE_IMP",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T6_MILK",
+     "count": 48,
+     "artifact": false
+    },
+    {
+     "id": "T6_FOXGLOVE",
+     "count": 24,
+     "artifact": false
+    },
+    {
+     "id": "T3_EGG",
+     "count": 12,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL1",
+     "count": 30,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T6_POTION_LAVA@2",
+   "base": "T6_POTION_LAVA",
+   "family": "POTION_LAVA",
+   "tier": 6,
+   "enchant": 2,
+   "amount": 10,
+   "focus": 494,
+   "ingredients": [
+    {
+     "id": "T5_ALCHEMY_RARE_IMP",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T6_MILK",
+     "count": 48,
+     "artifact": false
+    },
+    {
+     "id": "T6_FOXGLOVE",
+     "count": 24,
+     "artifact": false
+    },
+    {
+     "id": "T3_EGG",
+     "count": 12,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL2",
+     "count": 30,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T6_POTION_LAVA@3",
+   "base": "T6_POTION_LAVA",
+   "family": "POTION_LAVA",
+   "tier": 6,
+   "enchant": 3,
+   "amount": 10,
+   "focus": 895,
+   "ingredients": [
+    {
+     "id": "T5_ALCHEMY_RARE_IMP",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T6_MILK",
+     "count": 48,
+     "artifact": false
+    },
+    {
+     "id": "T6_FOXGLOVE",
+     "count": 24,
+     "artifact": false
+    },
+    {
+     "id": "T3_EGG",
+     "count": 12,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL3",
+     "count": 30,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T8_POTION_LAVA",
+   "base": "T8_POTION_LAVA",
+   "family": "POTION_LAVA",
+   "tier": 8,
+   "enchant": 0,
+   "amount": 10,
+   "focus": 1272,
+   "ingredients": [
+    {
+     "id": "T7_ALCHEMY_RARE_IMP",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T8_MILK",
+     "count": 144,
+     "artifact": false
+    },
+    {
+     "id": "T8_YARROW",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T7_MULLEIN",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T5_EGG",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T8_ALCOHOL",
+     "count": 36,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T8_POTION_LAVA@1",
+   "base": "T8_POTION_LAVA",
+   "family": "POTION_LAVA",
+   "tier": 8,
+   "enchant": 1,
+   "amount": 10,
+   "focus": 1472,
+   "ingredients": [
+    {
+     "id": "T7_ALCHEMY_RARE_IMP",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T8_MILK",
+     "count": 144,
+     "artifact": false
+    },
+    {
+     "id": "T8_YARROW",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T7_MULLEIN",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T5_EGG",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T8_ALCOHOL",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL1",
+     "count": 90,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T8_POTION_LAVA@2",
+   "base": "T8_POTION_LAVA",
+   "family": "POTION_LAVA",
+   "tier": 8,
+   "enchant": 2,
+   "amount": 10,
+   "focus": 1873,
+   "ingredients": [
+    {
+     "id": "T7_ALCHEMY_RARE_IMP",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T8_MILK",
+     "count": 144,
+     "artifact": false
+    },
+    {
+     "id": "T8_YARROW",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T7_MULLEIN",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T5_EGG",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T8_ALCOHOL",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL2",
+     "count": 90,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T8_POTION_LAVA@3",
+   "base": "T8_POTION_LAVA",
+   "family": "POTION_LAVA",
+   "tier": 8,
+   "enchant": 3,
+   "amount": 10,
+   "focus": 3073,
+   "ingredients": [
+    {
+     "id": "T7_ALCHEMY_RARE_IMP",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T8_MILK",
+     "count": 144,
+     "artifact": false
+    },
+    {
+     "id": "T8_YARROW",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T7_MULLEIN",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T5_EGG",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T8_ALCOHOL",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL3",
+     "count": 90,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T4_POTION_LIFEWARD",
+   "base": "T4_POTION_LIFEWARD",
+   "family": "POTION_LIFEWARD",
+   "tier": 4,
+   "enchant": 0,
+   "amount": 10,
+   "focus": 56,
+   "ingredients": [
+    {
+     "id": "T4_ALCHEMY_RARE_DRAGONAREA",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T4_BURDOCK",
+     "count": 16,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T4_POTION_LIFEWARD@1",
+   "base": "T4_POTION_LIFEWARD",
+   "family": "POTION_LIFEWARD",
+   "tier": 4,
+   "enchant": 1,
+   "amount": 10,
+   "focus": 78,
+   "ingredients": [
+    {
+     "id": "T4_ALCHEMY_RARE_DRAGONAREA",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T4_BURDOCK",
+     "count": 16,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL1",
+     "count": 10,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T4_POTION_LIFEWARD@2",
+   "base": "T4_POTION_LIFEWARD",
+   "family": "POTION_LIFEWARD",
+   "tier": 4,
+   "enchant": 2,
+   "amount": 10,
+   "focus": 123,
+   "ingredients": [
+    {
+     "id": "T4_ALCHEMY_RARE_DRAGONAREA",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T4_BURDOCK",
+     "count": 16,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL2",
+     "count": 10,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T4_POTION_LIFEWARD@3",
+   "base": "T4_POTION_LIFEWARD",
+   "family": "POTION_LIFEWARD",
+   "tier": 4,
+   "enchant": 3,
+   "amount": 10,
+   "focus": 256,
+   "ingredients": [
+    {
+     "id": "T4_ALCHEMY_RARE_DRAGONAREA",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T4_BURDOCK",
+     "count": 16,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL3",
+     "count": 10,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T6_POTION_LIFEWARD",
+   "base": "T6_POTION_LIFEWARD",
+   "family": "POTION_LIFEWARD",
+   "tier": 6,
+   "enchant": 0,
+   "amount": 10,
+   "focus": 294,
+   "ingredients": [
+    {
+     "id": "T6_ALCHEMY_RARE_DRAGONAREA",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T6_FOXGLOVE",
+     "count": 48,
+     "artifact": false
+    },
+    {
+     "id": "T5_TEASEL",
+     "count": 24,
+     "artifact": false
+    },
+    {
+     "id": "T2_AGARIC",
+     "count": 12,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T6_POTION_LIFEWARD@1",
+   "base": "T6_POTION_LIFEWARD",
+   "family": "POTION_LIFEWARD",
+   "tier": 6,
+   "enchant": 1,
+   "amount": 10,
+   "focus": 361,
+   "ingredients": [
+    {
+     "id": "T6_ALCHEMY_RARE_DRAGONAREA",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T6_FOXGLOVE",
+     "count": 48,
+     "artifact": false
+    },
+    {
+     "id": "T5_TEASEL",
+     "count": 24,
+     "artifact": false
+    },
+    {
+     "id": "T2_AGARIC",
+     "count": 12,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL1",
+     "count": 30,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T6_POTION_LIFEWARD@2",
+   "base": "T6_POTION_LIFEWARD",
+   "family": "POTION_LIFEWARD",
+   "tier": 6,
+   "enchant": 2,
+   "amount": 10,
+   "focus": 494,
+   "ingredients": [
+    {
+     "id": "T6_ALCHEMY_RARE_DRAGONAREA",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T6_FOXGLOVE",
+     "count": 48,
+     "artifact": false
+    },
+    {
+     "id": "T5_TEASEL",
+     "count": 24,
+     "artifact": false
+    },
+    {
+     "id": "T2_AGARIC",
+     "count": 12,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL2",
+     "count": 30,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T6_POTION_LIFEWARD@3",
+   "base": "T6_POTION_LIFEWARD",
+   "family": "POTION_LIFEWARD",
+   "tier": 6,
+   "enchant": 3,
+   "amount": 10,
+   "focus": 895,
+   "ingredients": [
+    {
+     "id": "T6_ALCHEMY_RARE_DRAGONAREA",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T6_FOXGLOVE",
+     "count": 48,
+     "artifact": false
+    },
+    {
+     "id": "T5_TEASEL",
+     "count": 24,
+     "artifact": false
+    },
+    {
+     "id": "T2_AGARIC",
+     "count": 12,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL3",
+     "count": 30,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T8_POTION_LIFEWARD",
+   "base": "T8_POTION_LIFEWARD",
+   "family": "POTION_LIFEWARD",
+   "tier": 8,
+   "enchant": 0,
+   "amount": 10,
+   "focus": 1296,
+   "ingredients": [
+    {
+     "id": "T8_ALCHEMY_RARE_DRAGONAREA",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T8_YARROW",
+     "count": 144,
+     "artifact": false
+    },
+    {
+     "id": "T7_MULLEIN",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T5_TEASEL",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T2_AGARIC",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T8_ALCOHOL",
+     "count": 36,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T8_POTION_LIFEWARD@1",
+   "base": "T8_POTION_LIFEWARD",
+   "family": "POTION_LIFEWARD",
+   "tier": 8,
+   "enchant": 1,
+   "amount": 10,
+   "focus": 1496,
+   "ingredients": [
+    {
+     "id": "T8_ALCHEMY_RARE_DRAGONAREA",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T8_YARROW",
+     "count": 144,
+     "artifact": false
+    },
+    {
+     "id": "T7_MULLEIN",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T5_TEASEL",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T2_AGARIC",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T8_ALCOHOL",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL1",
+     "count": 90,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T8_POTION_LIFEWARD@2",
+   "base": "T8_POTION_LIFEWARD",
+   "family": "POTION_LIFEWARD",
+   "tier": 8,
+   "enchant": 2,
+   "amount": 10,
+   "focus": 1896,
+   "ingredients": [
+    {
+     "id": "T8_ALCHEMY_RARE_DRAGONAREA",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T8_YARROW",
+     "count": 144,
+     "artifact": false
+    },
+    {
+     "id": "T7_MULLEIN",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T5_TEASEL",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T2_AGARIC",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T8_ALCOHOL",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL2",
+     "count": 90,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T8_POTION_LIFEWARD@3",
+   "base": "T8_POTION_LIFEWARD",
+   "family": "POTION_LIFEWARD",
+   "tier": 8,
+   "enchant": 3,
+   "amount": 10,
+   "focus": 3097,
+   "ingredients": [
+    {
+     "id": "T8_ALCHEMY_RARE_DRAGONAREA",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T8_YARROW",
+     "count": 144,
+     "artifact": false
+    },
+    {
+     "id": "T7_MULLEIN",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T5_TEASEL",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T2_AGARIC",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T8_ALCOHOL",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL3",
+     "count": 90,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T3_POTION_MOB_RESET",
+   "base": "T3_POTION_MOB_RESET",
+   "family": "POTION_MOB_RESET",
+   "tier": 3,
+   "enchant": 0,
+   "amount": 10,
+   "focus": 56,
+   "ingredients": [
+    {
+     "id": "T3_ALCHEMY_RARE_PANTHER",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T3_COMFREY",
+     "count": 16,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T3_POTION_MOB_RESET@1",
+   "base": "T3_POTION_MOB_RESET",
+   "family": "POTION_MOB_RESET",
+   "tier": 3,
+   "enchant": 1,
+   "amount": 10,
+   "focus": 78,
+   "ingredients": [
+    {
+     "id": "T3_ALCHEMY_RARE_PANTHER",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T3_COMFREY",
+     "count": 16,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL1",
+     "count": 10,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T3_POTION_MOB_RESET@2",
+   "base": "T3_POTION_MOB_RESET",
+   "family": "POTION_MOB_RESET",
+   "tier": 3,
+   "enchant": 2,
+   "amount": 10,
+   "focus": 123,
+   "ingredients": [
+    {
+     "id": "T3_ALCHEMY_RARE_PANTHER",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T3_COMFREY",
+     "count": 16,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL2",
+     "count": 10,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T3_POTION_MOB_RESET@3",
+   "base": "T3_POTION_MOB_RESET",
+   "family": "POTION_MOB_RESET",
+   "tier": 3,
+   "enchant": 3,
+   "amount": 10,
+   "focus": 256,
+   "ingredients": [
+    {
+     "id": "T3_ALCHEMY_RARE_PANTHER",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T3_COMFREY",
+     "count": 16,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL3",
+     "count": 10,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T5_POTION_MOB_RESET",
+   "base": "T5_POTION_MOB_RESET",
+   "family": "POTION_MOB_RESET",
+   "tier": 5,
+   "enchant": 0,
+   "amount": 10,
+   "focus": 294,
+   "ingredients": [
+    {
+     "id": "T5_ALCHEMY_RARE_PANTHER",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T5_TEASEL",
+     "count": 48,
+     "artifact": false
+    },
+    {
+     "id": "T4_BURDOCK",
+     "count": 24,
+     "artifact": false
+    },
+    {
+     "id": "T2_AGARIC",
+     "count": 12,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T5_POTION_MOB_RESET@1",
+   "base": "T5_POTION_MOB_RESET",
+   "family": "POTION_MOB_RESET",
+   "tier": 5,
+   "enchant": 1,
+   "amount": 10,
+   "focus": 361,
+   "ingredients": [
+    {
+     "id": "T5_ALCHEMY_RARE_PANTHER",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T5_TEASEL",
+     "count": 48,
+     "artifact": false
+    },
+    {
+     "id": "T4_BURDOCK",
+     "count": 24,
+     "artifact": false
+    },
+    {
+     "id": "T2_AGARIC",
+     "count": 12,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL1",
+     "count": 30,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T5_POTION_MOB_RESET@2",
+   "base": "T5_POTION_MOB_RESET",
+   "family": "POTION_MOB_RESET",
+   "tier": 5,
+   "enchant": 2,
+   "amount": 10,
+   "focus": 494,
+   "ingredients": [
+    {
+     "id": "T5_ALCHEMY_RARE_PANTHER",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T5_TEASEL",
+     "count": 48,
+     "artifact": false
+    },
+    {
+     "id": "T4_BURDOCK",
+     "count": 24,
+     "artifact": false
+    },
+    {
+     "id": "T2_AGARIC",
+     "count": 12,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL2",
+     "count": 30,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T5_POTION_MOB_RESET@3",
+   "base": "T5_POTION_MOB_RESET",
+   "family": "POTION_MOB_RESET",
+   "tier": 5,
+   "enchant": 3,
+   "amount": 10,
+   "focus": 895,
+   "ingredients": [
+    {
+     "id": "T5_ALCHEMY_RARE_PANTHER",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T5_TEASEL",
+     "count": 48,
+     "artifact": false
+    },
+    {
+     "id": "T4_BURDOCK",
+     "count": 24,
+     "artifact": false
+    },
+    {
+     "id": "T2_AGARIC",
+     "count": 12,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL3",
+     "count": 30,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T7_POTION_MOB_RESET",
+   "base": "T7_POTION_MOB_RESET",
+   "family": "POTION_MOB_RESET",
+   "tier": 7,
+   "enchant": 0,
+   "amount": 10,
+   "focus": 1272,
+   "ingredients": [
+    {
+     "id": "T7_ALCHEMY_RARE_PANTHER",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T7_MULLEIN",
+     "count": 144,
+     "artifact": false
+    },
+    {
+     "id": "T6_FOXGLOVE",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T3_COMFREY",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T2_AGARIC",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T7_ALCOHOL",
+     "count": 36,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T7_POTION_MOB_RESET@1",
+   "base": "T7_POTION_MOB_RESET",
+   "family": "POTION_MOB_RESET",
+   "tier": 7,
+   "enchant": 1,
+   "amount": 10,
+   "focus": 1472,
+   "ingredients": [
+    {
+     "id": "T7_ALCHEMY_RARE_PANTHER",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T7_MULLEIN",
+     "count": 144,
+     "artifact": false
+    },
+    {
+     "id": "T6_FOXGLOVE",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T3_COMFREY",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T2_AGARIC",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T7_ALCOHOL",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL1",
+     "count": 90,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T7_POTION_MOB_RESET@2",
+   "base": "T7_POTION_MOB_RESET",
+   "family": "POTION_MOB_RESET",
+   "tier": 7,
+   "enchant": 2,
+   "amount": 10,
+   "focus": 1873,
+   "ingredients": [
+    {
+     "id": "T7_ALCHEMY_RARE_PANTHER",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T7_MULLEIN",
+     "count": 144,
+     "artifact": false
+    },
+    {
+     "id": "T6_FOXGLOVE",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T3_COMFREY",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T2_AGARIC",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T7_ALCOHOL",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL2",
+     "count": 90,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T7_POTION_MOB_RESET@3",
+   "base": "T7_POTION_MOB_RESET",
+   "family": "POTION_MOB_RESET",
+   "tier": 7,
+   "enchant": 3,
+   "amount": 10,
+   "focus": 3073,
+   "ingredients": [
+    {
+     "id": "T7_ALCHEMY_RARE_PANTHER",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T7_MULLEIN",
+     "count": 144,
+     "artifact": false
+    },
+    {
+     "id": "T6_FOXGLOVE",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T3_COMFREY",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T2_AGARIC",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T7_ALCOHOL",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL3",
+     "count": 90,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T3_POTION_REVIVE",
+   "base": "T3_POTION_REVIVE",
+   "family": "POTION_REVIVE",
+   "tier": 3,
+   "enchant": 0,
+   "amount": 5,
+   "focus": 56,
+   "ingredients": [
+    {
+     "id": "T3_COMFREY",
+     "count": 8,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T3_POTION_REVIVE@1",
+   "base": "T3_POTION_REVIVE",
+   "family": "POTION_REVIVE",
+   "tier": 3,
+   "enchant": 1,
+   "amount": 5,
+   "focus": 78,
+   "ingredients": [
+    {
+     "id": "T3_COMFREY",
+     "count": 8,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL1",
+     "count": 5,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T3_POTION_REVIVE@2",
+   "base": "T3_POTION_REVIVE",
+   "family": "POTION_REVIVE",
+   "tier": 3,
+   "enchant": 2,
+   "amount": 5,
+   "focus": 123,
+   "ingredients": [
+    {
+     "id": "T3_COMFREY",
+     "count": 8,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL2",
+     "count": 5,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T3_POTION_REVIVE@3",
+   "base": "T3_POTION_REVIVE",
+   "family": "POTION_REVIVE",
+   "tier": 3,
+   "enchant": 3,
+   "amount": 5,
+   "focus": 256,
+   "ingredients": [
+    {
+     "id": "T3_COMFREY",
+     "count": 8,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL3",
+     "count": 5,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T5_POTION_REVIVE",
+   "base": "T5_POTION_REVIVE",
+   "family": "POTION_REVIVE",
+   "tier": 5,
+   "enchant": 0,
+   "amount": 5,
+   "focus": 294,
+   "ingredients": [
+    {
+     "id": "T5_TEASEL",
+     "count": 24,
+     "artifact": false
+    },
+    {
+     "id": "T4_BURDOCK",
+     "count": 12,
+     "artifact": false
+    },
+    {
+     "id": "T5_EGG",
+     "count": 6,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T5_POTION_REVIVE@1",
+   "base": "T5_POTION_REVIVE",
+   "family": "POTION_REVIVE",
+   "tier": 5,
+   "enchant": 1,
+   "amount": 5,
+   "focus": 361,
+   "ingredients": [
+    {
+     "id": "T5_TEASEL",
+     "count": 24,
+     "artifact": false
+    },
+    {
+     "id": "T4_BURDOCK",
+     "count": 12,
+     "artifact": false
+    },
+    {
+     "id": "T5_EGG",
+     "count": 6,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL1",
+     "count": 15,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T5_POTION_REVIVE@2",
+   "base": "T5_POTION_REVIVE",
+   "family": "POTION_REVIVE",
+   "tier": 5,
+   "enchant": 2,
+   "amount": 5,
+   "focus": 494,
+   "ingredients": [
+    {
+     "id": "T5_TEASEL",
+     "count": 24,
+     "artifact": false
+    },
+    {
+     "id": "T4_BURDOCK",
+     "count": 12,
+     "artifact": false
+    },
+    {
+     "id": "T5_EGG",
+     "count": 6,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL2",
+     "count": 15,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T5_POTION_REVIVE@3",
+   "base": "T5_POTION_REVIVE",
+   "family": "POTION_REVIVE",
+   "tier": 5,
+   "enchant": 3,
+   "amount": 5,
+   "focus": 895,
+   "ingredients": [
+    {
+     "id": "T5_TEASEL",
+     "count": 24,
+     "artifact": false
+    },
+    {
+     "id": "T4_BURDOCK",
+     "count": 12,
+     "artifact": false
+    },
+    {
+     "id": "T5_EGG",
+     "count": 6,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL3",
+     "count": 15,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T7_POTION_REVIVE",
+   "base": "T7_POTION_REVIVE",
+   "family": "POTION_REVIVE",
+   "tier": 7,
+   "enchant": 0,
+   "amount": 5,
+   "focus": 1020,
+   "ingredients": [
+    {
+     "id": "T7_MULLEIN",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T6_FOXGLOVE",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T5_EGG",
+     "count": 18,
+     "artifact": false
+    },
+    {
+     "id": "T7_ALCOHOL",
+     "count": 18,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T7_POTION_REVIVE@1",
+   "base": "T7_POTION_REVIVE",
+   "family": "POTION_REVIVE",
+   "tier": 7,
+   "enchant": 1,
+   "amount": 5,
+   "focus": 1220,
+   "ingredients": [
+    {
+     "id": "T7_MULLEIN",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T6_FOXGLOVE",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T5_EGG",
+     "count": 18,
+     "artifact": false
+    },
+    {
+     "id": "T7_ALCOHOL",
+     "count": 18,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL1",
+     "count": 45,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T7_POTION_REVIVE@2",
+   "base": "T7_POTION_REVIVE",
+   "family": "POTION_REVIVE",
+   "tier": 7,
+   "enchant": 2,
+   "amount": 5,
+   "focus": 1620,
+   "ingredients": [
+    {
+     "id": "T7_MULLEIN",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T6_FOXGLOVE",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T5_EGG",
+     "count": 18,
+     "artifact": false
+    },
+    {
+     "id": "T7_ALCOHOL",
+     "count": 18,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL2",
+     "count": 45,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T7_POTION_REVIVE@3",
+   "base": "T7_POTION_REVIVE",
+   "family": "POTION_REVIVE",
+   "tier": 7,
+   "enchant": 3,
+   "amount": 5,
+   "focus": 2821,
+   "ingredients": [
+    {
+     "id": "T7_MULLEIN",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T6_FOXGLOVE",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T5_EGG",
+     "count": 18,
+     "artifact": false
+    },
+    {
+     "id": "T7_ALCOHOL",
+     "count": 18,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL3",
+     "count": 45,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T3_POTION_SLOWFIELD",
+   "base": "T3_POTION_SLOWFIELD",
+   "family": "POTION_SLOWFIELD",
+   "tier": 3,
+   "enchant": 0,
+   "amount": 5,
+   "focus": 56,
+   "ingredients": [
+    {
+     "id": "T3_COMFREY",
+     "count": 8,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T3_POTION_SLOWFIELD@1",
+   "base": "T3_POTION_SLOWFIELD",
+   "family": "POTION_SLOWFIELD",
+   "tier": 3,
+   "enchant": 1,
+   "amount": 5,
+   "focus": 78,
+   "ingredients": [
+    {
+     "id": "T3_COMFREY",
+     "count": 8,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL1",
+     "count": 5,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T3_POTION_SLOWFIELD@2",
+   "base": "T3_POTION_SLOWFIELD",
+   "family": "POTION_SLOWFIELD",
+   "tier": 3,
+   "enchant": 2,
+   "amount": 5,
+   "focus": 123,
+   "ingredients": [
+    {
+     "id": "T3_COMFREY",
+     "count": 8,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL2",
+     "count": 5,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T3_POTION_SLOWFIELD@3",
+   "base": "T3_POTION_SLOWFIELD",
+   "family": "POTION_SLOWFIELD",
+   "tier": 3,
+   "enchant": 3,
+   "amount": 5,
+   "focus": 256,
+   "ingredients": [
+    {
+     "id": "T3_COMFREY",
+     "count": 8,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL3",
+     "count": 5,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T5_POTION_SLOWFIELD",
+   "base": "T5_POTION_SLOWFIELD",
+   "family": "POTION_SLOWFIELD",
+   "tier": 5,
+   "enchant": 0,
+   "amount": 5,
+   "focus": 294,
+   "ingredients": [
+    {
+     "id": "T5_TEASEL",
+     "count": 24,
+     "artifact": false
+    },
+    {
+     "id": "T4_BURDOCK",
+     "count": 12,
+     "artifact": false
+    },
+    {
+     "id": "T5_EGG",
+     "count": 6,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T5_POTION_SLOWFIELD@1",
+   "base": "T5_POTION_SLOWFIELD",
+   "family": "POTION_SLOWFIELD",
+   "tier": 5,
+   "enchant": 1,
+   "amount": 5,
+   "focus": 361,
+   "ingredients": [
+    {
+     "id": "T5_TEASEL",
+     "count": 24,
+     "artifact": false
+    },
+    {
+     "id": "T4_BURDOCK",
+     "count": 12,
+     "artifact": false
+    },
+    {
+     "id": "T5_EGG",
+     "count": 6,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL1",
+     "count": 15,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T5_POTION_SLOWFIELD@2",
+   "base": "T5_POTION_SLOWFIELD",
+   "family": "POTION_SLOWFIELD",
+   "tier": 5,
+   "enchant": 2,
+   "amount": 5,
+   "focus": 494,
+   "ingredients": [
+    {
+     "id": "T5_TEASEL",
+     "count": 24,
+     "artifact": false
+    },
+    {
+     "id": "T4_BURDOCK",
+     "count": 12,
+     "artifact": false
+    },
+    {
+     "id": "T5_EGG",
+     "count": 6,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL2",
+     "count": 15,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T5_POTION_SLOWFIELD@3",
+   "base": "T5_POTION_SLOWFIELD",
+   "family": "POTION_SLOWFIELD",
+   "tier": 5,
+   "enchant": 3,
+   "amount": 5,
+   "focus": 895,
+   "ingredients": [
+    {
+     "id": "T5_TEASEL",
+     "count": 24,
+     "artifact": false
+    },
+    {
+     "id": "T4_BURDOCK",
+     "count": 12,
+     "artifact": false
+    },
+    {
+     "id": "T5_EGG",
+     "count": 6,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL3",
+     "count": 15,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T7_POTION_SLOWFIELD",
+   "base": "T7_POTION_SLOWFIELD",
+   "family": "POTION_SLOWFIELD",
+   "tier": 7,
+   "enchant": 0,
+   "amount": 5,
+   "focus": 1272,
+   "ingredients": [
+    {
+     "id": "T7_MULLEIN",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T6_FOXGLOVE",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T4_BURDOCK",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T5_EGG",
+     "count": 18,
+     "artifact": false
+    },
+    {
+     "id": "T7_ALCOHOL",
+     "count": 18,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T7_POTION_SLOWFIELD@1",
+   "base": "T7_POTION_SLOWFIELD",
+   "family": "POTION_SLOWFIELD",
+   "tier": 7,
+   "enchant": 1,
+   "amount": 5,
+   "focus": 1472,
+   "ingredients": [
+    {
+     "id": "T7_MULLEIN",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T6_FOXGLOVE",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T4_BURDOCK",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T5_EGG",
+     "count": 18,
+     "artifact": false
+    },
+    {
+     "id": "T7_ALCOHOL",
+     "count": 18,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL1",
+     "count": 45,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T7_POTION_SLOWFIELD@2",
+   "base": "T7_POTION_SLOWFIELD",
+   "family": "POTION_SLOWFIELD",
+   "tier": 7,
+   "enchant": 2,
+   "amount": 5,
+   "focus": 1873,
+   "ingredients": [
+    {
+     "id": "T7_MULLEIN",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T6_FOXGLOVE",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T4_BURDOCK",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T5_EGG",
+     "count": 18,
+     "artifact": false
+    },
+    {
+     "id": "T7_ALCOHOL",
+     "count": 18,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL2",
+     "count": 45,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T7_POTION_SLOWFIELD@3",
+   "base": "T7_POTION_SLOWFIELD",
+   "family": "POTION_SLOWFIELD",
+   "tier": 7,
+   "enchant": 3,
+   "amount": 5,
+   "focus": 3073,
+   "ingredients": [
+    {
+     "id": "T7_MULLEIN",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T6_FOXGLOVE",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T4_BURDOCK",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T5_EGG",
+     "count": 18,
+     "artifact": false
+    },
+    {
+     "id": "T7_ALCOHOL",
+     "count": 18,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL3",
+     "count": 45,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T3_POTION_STONESKIN",
+   "base": "T3_POTION_STONESKIN",
+   "family": "POTION_STONESKIN",
+   "tier": 3,
+   "enchant": 0,
+   "amount": 5,
+   "focus": 56,
+   "ingredients": [
+    {
+     "id": "T3_COMFREY",
+     "count": 8,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T3_POTION_STONESKIN@1",
+   "base": "T3_POTION_STONESKIN",
+   "family": "POTION_STONESKIN",
+   "tier": 3,
+   "enchant": 1,
+   "amount": 5,
+   "focus": 78,
+   "ingredients": [
+    {
+     "id": "T3_COMFREY",
+     "count": 8,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL1",
+     "count": 5,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T3_POTION_STONESKIN@2",
+   "base": "T3_POTION_STONESKIN",
+   "family": "POTION_STONESKIN",
+   "tier": 3,
+   "enchant": 2,
+   "amount": 5,
+   "focus": 123,
+   "ingredients": [
+    {
+     "id": "T3_COMFREY",
+     "count": 8,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL2",
+     "count": 5,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T3_POTION_STONESKIN@3",
+   "base": "T3_POTION_STONESKIN",
+   "family": "POTION_STONESKIN",
+   "tier": 3,
+   "enchant": 3,
+   "amount": 5,
+   "focus": 256,
+   "ingredients": [
+    {
+     "id": "T3_COMFREY",
+     "count": 8,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL3",
+     "count": 5,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T5_POTION_STONESKIN",
+   "base": "T5_POTION_STONESKIN",
+   "family": "POTION_STONESKIN",
+   "tier": 5,
+   "enchant": 0,
+   "amount": 5,
+   "focus": 294,
+   "ingredients": [
+    {
+     "id": "T5_TEASEL",
+     "count": 24,
+     "artifact": false
+    },
+    {
+     "id": "T4_BURDOCK",
+     "count": 12,
+     "artifact": false
+    },
+    {
+     "id": "T4_MILK",
+     "count": 6,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T5_POTION_STONESKIN@1",
+   "base": "T5_POTION_STONESKIN",
+   "family": "POTION_STONESKIN",
+   "tier": 5,
+   "enchant": 1,
+   "amount": 5,
+   "focus": 361,
+   "ingredients": [
+    {
+     "id": "T5_TEASEL",
+     "count": 24,
+     "artifact": false
+    },
+    {
+     "id": "T4_BURDOCK",
+     "count": 12,
+     "artifact": false
+    },
+    {
+     "id": "T4_MILK",
+     "count": 6,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL1",
+     "count": 15,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T5_POTION_STONESKIN@2",
+   "base": "T5_POTION_STONESKIN",
+   "family": "POTION_STONESKIN",
+   "tier": 5,
+   "enchant": 2,
+   "amount": 5,
+   "focus": 494,
+   "ingredients": [
+    {
+     "id": "T5_TEASEL",
+     "count": 24,
+     "artifact": false
+    },
+    {
+     "id": "T4_BURDOCK",
+     "count": 12,
+     "artifact": false
+    },
+    {
+     "id": "T4_MILK",
+     "count": 6,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL2",
+     "count": 15,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T5_POTION_STONESKIN@3",
+   "base": "T5_POTION_STONESKIN",
+   "family": "POTION_STONESKIN",
+   "tier": 5,
+   "enchant": 3,
+   "amount": 5,
+   "focus": 895,
+   "ingredients": [
+    {
+     "id": "T5_TEASEL",
+     "count": 24,
+     "artifact": false
+    },
+    {
+     "id": "T4_BURDOCK",
+     "count": 12,
+     "artifact": false
+    },
+    {
+     "id": "T4_MILK",
+     "count": 6,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL3",
+     "count": 15,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T7_POTION_STONESKIN",
+   "base": "T7_POTION_STONESKIN",
+   "family": "POTION_STONESKIN",
+   "tier": 7,
+   "enchant": 0,
+   "amount": 5,
+   "focus": 1272,
+   "ingredients": [
+    {
+     "id": "T7_MULLEIN",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T6_FOXGLOVE",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T4_BURDOCK",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T6_MILK",
+     "count": 18,
+     "artifact": false
+    },
+    {
+     "id": "T7_ALCOHOL",
+     "count": 18,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T7_POTION_STONESKIN@1",
+   "base": "T7_POTION_STONESKIN",
+   "family": "POTION_STONESKIN",
+   "tier": 7,
+   "enchant": 1,
+   "amount": 5,
+   "focus": 1472,
+   "ingredients": [
+    {
+     "id": "T7_MULLEIN",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T6_FOXGLOVE",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T4_BURDOCK",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T6_MILK",
+     "count": 18,
+     "artifact": false
+    },
+    {
+     "id": "T7_ALCOHOL",
+     "count": 18,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL1",
+     "count": 45,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T7_POTION_STONESKIN@2",
+   "base": "T7_POTION_STONESKIN",
+   "family": "POTION_STONESKIN",
+   "tier": 7,
+   "enchant": 2,
+   "amount": 5,
+   "focus": 1873,
+   "ingredients": [
+    {
+     "id": "T7_MULLEIN",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T6_FOXGLOVE",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T4_BURDOCK",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T6_MILK",
+     "count": 18,
+     "artifact": false
+    },
+    {
+     "id": "T7_ALCOHOL",
+     "count": 18,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL2",
+     "count": 45,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T7_POTION_STONESKIN@3",
+   "base": "T7_POTION_STONESKIN",
+   "family": "POTION_STONESKIN",
+   "tier": 7,
+   "enchant": 3,
+   "amount": 5,
+   "focus": 3073,
+   "ingredients": [
+    {
+     "id": "T7_MULLEIN",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T6_FOXGLOVE",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T4_BURDOCK",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T6_MILK",
+     "count": 18,
+     "artifact": false
+    },
+    {
+     "id": "T7_ALCOHOL",
+     "count": 18,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL3",
+     "count": 45,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T4_POTION_TORNADO",
+   "base": "T4_POTION_TORNADO",
+   "family": "POTION_TORNADO",
+   "tier": 4,
+   "enchant": 0,
+   "amount": 10,
+   "focus": 56,
+   "ingredients": [
+    {
+     "id": "T3_ALCHEMY_RARE_EAGLE",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T4_BURDOCK",
+     "count": 16,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T4_POTION_TORNADO@1",
+   "base": "T4_POTION_TORNADO",
+   "family": "POTION_TORNADO",
+   "tier": 4,
+   "enchant": 1,
+   "amount": 10,
+   "focus": 78,
+   "ingredients": [
+    {
+     "id": "T3_ALCHEMY_RARE_EAGLE",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T4_BURDOCK",
+     "count": 16,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL1",
+     "count": 10,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T4_POTION_TORNADO@2",
+   "base": "T4_POTION_TORNADO",
+   "family": "POTION_TORNADO",
+   "tier": 4,
+   "enchant": 2,
+   "amount": 10,
+   "focus": 123,
+   "ingredients": [
+    {
+     "id": "T3_ALCHEMY_RARE_EAGLE",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T4_BURDOCK",
+     "count": 16,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL2",
+     "count": 10,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T4_POTION_TORNADO@3",
+   "base": "T4_POTION_TORNADO",
+   "family": "POTION_TORNADO",
+   "tier": 4,
+   "enchant": 3,
+   "amount": 10,
+   "focus": 256,
+   "ingredients": [
+    {
+     "id": "T3_ALCHEMY_RARE_EAGLE",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T4_BURDOCK",
+     "count": 16,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL3",
+     "count": 10,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T6_POTION_TORNADO",
+   "base": "T6_POTION_TORNADO",
+   "family": "POTION_TORNADO",
+   "tier": 6,
+   "enchant": 0,
+   "amount": 10,
+   "focus": 294,
+   "ingredients": [
+    {
+     "id": "T5_ALCHEMY_RARE_EAGLE",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T6_FOXGLOVE",
+     "count": 48,
+     "artifact": false
+    },
+    {
+     "id": "T5_TEASEL",
+     "count": 24,
+     "artifact": false
+    },
+    {
+     "id": "T3_EGG",
+     "count": 12,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T6_POTION_TORNADO@1",
+   "base": "T6_POTION_TORNADO",
+   "family": "POTION_TORNADO",
+   "tier": 6,
+   "enchant": 1,
+   "amount": 10,
+   "focus": 361,
+   "ingredients": [
+    {
+     "id": "T5_ALCHEMY_RARE_EAGLE",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T6_FOXGLOVE",
+     "count": 48,
+     "artifact": false
+    },
+    {
+     "id": "T5_TEASEL",
+     "count": 24,
+     "artifact": false
+    },
+    {
+     "id": "T3_EGG",
+     "count": 12,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL1",
+     "count": 30,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T6_POTION_TORNADO@2",
+   "base": "T6_POTION_TORNADO",
+   "family": "POTION_TORNADO",
+   "tier": 6,
+   "enchant": 2,
+   "amount": 10,
+   "focus": 494,
+   "ingredients": [
+    {
+     "id": "T5_ALCHEMY_RARE_EAGLE",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T6_FOXGLOVE",
+     "count": 48,
+     "artifact": false
+    },
+    {
+     "id": "T5_TEASEL",
+     "count": 24,
+     "artifact": false
+    },
+    {
+     "id": "T3_EGG",
+     "count": 12,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL2",
+     "count": 30,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T6_POTION_TORNADO@3",
+   "base": "T6_POTION_TORNADO",
+   "family": "POTION_TORNADO",
+   "tier": 6,
+   "enchant": 3,
+   "amount": 10,
+   "focus": 895,
+   "ingredients": [
+    {
+     "id": "T5_ALCHEMY_RARE_EAGLE",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T6_FOXGLOVE",
+     "count": 48,
+     "artifact": false
+    },
+    {
+     "id": "T5_TEASEL",
+     "count": 24,
+     "artifact": false
+    },
+    {
+     "id": "T3_EGG",
+     "count": 12,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL3",
+     "count": 30,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T8_POTION_TORNADO",
+   "base": "T8_POTION_TORNADO",
+   "family": "POTION_TORNADO",
+   "tier": 8,
+   "enchant": 0,
+   "amount": 10,
+   "focus": 1296,
+   "ingredients": [
+    {
+     "id": "T7_ALCHEMY_RARE_EAGLE",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T8_YARROW",
+     "count": 144,
+     "artifact": false
+    },
+    {
+     "id": "T7_MULLEIN",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T7_ALCOHOL",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T5_EGG",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T8_ALCOHOL",
+     "count": 36,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T8_POTION_TORNADO@1",
+   "base": "T8_POTION_TORNADO",
+   "family": "POTION_TORNADO",
+   "tier": 8,
+   "enchant": 1,
+   "amount": 10,
+   "focus": 1496,
+   "ingredients": [
+    {
+     "id": "T7_ALCHEMY_RARE_EAGLE",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T8_YARROW",
+     "count": 144,
+     "artifact": false
+    },
+    {
+     "id": "T7_MULLEIN",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T7_ALCOHOL",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T5_EGG",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T8_ALCOHOL",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL1",
+     "count": 90,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T8_POTION_TORNADO@2",
+   "base": "T8_POTION_TORNADO",
+   "family": "POTION_TORNADO",
+   "tier": 8,
+   "enchant": 2,
+   "amount": 10,
+   "focus": 1896,
+   "ingredients": [
+    {
+     "id": "T7_ALCHEMY_RARE_EAGLE",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T8_YARROW",
+     "count": 144,
+     "artifact": false
+    },
+    {
+     "id": "T7_MULLEIN",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T7_ALCOHOL",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T5_EGG",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T8_ALCOHOL",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL2",
+     "count": 90,
+     "artifact": false
+    }
+   ]
+  },
+  {
+   "id": "T8_POTION_TORNADO@3",
+   "base": "T8_POTION_TORNADO",
+   "family": "POTION_TORNADO",
+   "tier": 8,
+   "enchant": 3,
+   "amount": 10,
+   "focus": 3097,
+   "ingredients": [
+    {
+     "id": "T7_ALCHEMY_RARE_EAGLE",
+     "count": 1,
+     "artifact": true
+    },
+    {
+     "id": "T8_YARROW",
+     "count": 144,
+     "artifact": false
+    },
+    {
+     "id": "T7_MULLEIN",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T7_ALCOHOL",
+     "count": 72,
+     "artifact": false
+    },
+    {
+     "id": "T5_EGG",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T8_ALCOHOL",
+     "count": 36,
+     "artifact": false
+    },
+    {
+     "id": "T1_ALCHEMY_EXTRACT_LEVEL3",
+     "count": 90,
+     "artifact": false
+    }
+   ]
+  }
+ ],
+ "names": {
+  "T2_AGARIC": "Agaric ésotérique",
+  "T3_COMFREY": "Consoude feuille-vive",
+  "T4_BURDOCK": "Chardon crénelé",
+  "T5_TEASEL": "Cardère incendiaire",
+  "T6_FOXGLOVE": "Digitale furtive",
+  "T7_MULLEIN": "Molène ardente",
+  "T8_YARROW": "Mille-feuille morbide",
+  "T3_EGG": "Œufs de poule",
+  "T4_MILK": "Lait de chèvre",
+  "T5_EGG": "Œuf d'oie",
+  "T6_MILK": "Lait de mouton",
+  "T8_MILK": "Lait de vache",
+  "T2_POTION_HEAL": "Potion de soin mineure",
+  "T4_POTION_HEAL": "Potion de soin",
+  "T6_POTION_HEAL": "Potion de soin majeure",
+  "T2_POTION_ENERGY": "Potion d'énergie mineure",
+  "T4_POTION_ENERGY": "Potion d'énergie",
+  "T6_POTION_ENERGY": "Potion d'énergie majeure",
+  "T3_POTION_REVIVE": "Potion de gigantisme mineure",
+  "T5_POTION_REVIVE": "Potion de gigantisme",
+  "T7_POTION_REVIVE": "Potion de gigantisme majeure",
+  "T3_POTION_STONESKIN": "Potion de résistance mineure",
+  "T5_POTION_STONESKIN": "Potion de résistance",
+  "T7_POTION_STONESKIN": "Potion de résistance majeure",
+  "T3_POTION_SLOWFIELD": "Potion collante mineure",
+  "T5_POTION_SLOWFIELD": "Potion collante",
+  "T7_POTION_SLOWFIELD": "Potion collante majeure",
+  "T4_POTION_COOLDOWN": "Potion de poison mineure",
+  "T6_POTION_COOLDOWN": "Potion de poison",
+  "T8_POTION_COOLDOWN": "Potion de poison majeure",
+  "T8_POTION_CLEANSE": "Potion d'invisibilité",
+  "T3_POTION_MOB_RESET": "Potion de calme mineure",
+  "T5_POTION_MOB_RESET": "Potion de calme",
+  "T7_POTION_MOB_RESET": "Potion de calme majeure",
+  "T3_POTION_CLEANSE2": "Potion de purification mineure",
+  "T5_POTION_CLEANSE2": "Potion de purification",
+  "T7_POTION_CLEANSE2": "Potion de purification majeure",
+  "T3_POTION_ACID": "Potion d'acide mineure",
+  "T5_POTION_ACID": "Potion d'acide",
+  "T7_POTION_ACID": "Potion d'acide majeure",
+  "T4_POTION_BERSERK": "Potion de berserker mineure",
+  "T6_POTION_BERSERK": "Potion de berserker",
+  "T8_POTION_BERSERK": "Potion de berserker majeure",
+  "T4_POTION_LAVA": "Potion de feu infernal mineure",
+  "T6_POTION_LAVA": "Potion de feu infernal",
+  "T8_POTION_LAVA": "Potion de feu infernal majeure",
+  "T4_POTION_GATHER": "Potion de récolte mineure",
+  "T6_POTION_GATHER": "Potion de récolte",
+  "T8_POTION_GATHER": "Potion de récolte majeure",
+  "T4_POTION_TORNADO": "Tornade en bouteille mineure",
+  "T6_POTION_TORNADO": "Tornade en bouteille",
+  "T8_POTION_TORNADO": "Tornade en bouteille majeure",
+  "T4_POTION_LIFEWARD": "Potion de Garde-Vie Mineure",
+  "T6_POTION_LIFEWARD": "Potion de Garde-Vie",
+  "T8_POTION_LIFEWARD": "Potion de Garde-Vie Majeure",
+  "T4_BUTTER": "Beurre de chèvre",
+  "T6_BUTTER": "Beurre de mouton",
+  "T8_BUTTER": "Beurre de vache",
+  "T6_ALCOHOL": "Schnaps de patate",
+  "T7_ALCOHOL": "Gnôle de maïs",
+  "T8_ALCOHOL": "Gnôle de citrouille",
+  "T3_ALCHEMY_RARE_PANTHER": "Griffes de l'ombre résistantes",
+  "T5_ALCHEMY_RARE_PANTHER": "Griffes de l'ombre délicates",
+  "T7_ALCHEMY_RARE_PANTHER": "Griffes de l'ombre excellentes",
+  "T3_ALCHEMY_RARE_ENT": "Racine de sylvain résistante",
+  "T5_ALCHEMY_RARE_ENT": "Racine de sylvain délicate",
+  "T7_ALCHEMY_RARE_ENT": "Racine de sylvain excellente",
+  "T3_ALCHEMY_RARE_DIREBEAR": "Pattes d'esprit résistantes",
+  "T5_ALCHEMY_RARE_DIREBEAR": "Pattes d'esprit délicates",
+  "T7_ALCHEMY_RARE_DIREBEAR": "Pattes d'esprit excellentes",
+  "T3_ALCHEMY_RARE_WEREWOLF": "Crocs de loup-garou résistants",
+  "T5_ALCHEMY_RARE_WEREWOLF": "Crocs de loup-garou délicats",
+  "T7_ALCHEMY_RARE_WEREWOLF": "Crocs de loup-garou excellents",
+  "T3_ALCHEMY_RARE_IMP": "Corne de diablotin résistante",
+  "T5_ALCHEMY_RARE_IMP": "Corne de diablotin délicate",
+  "T7_ALCHEMY_RARE_IMP": "Corne de diablotin excellente",
+  "T3_ALCHEMY_RARE_ELEMENTAL": "Dent de pierre runique résistante",
+  "T5_ALCHEMY_RARE_ELEMENTAL": "Dent de pierre runique délicate",
+  "T7_ALCHEMY_RARE_ELEMENTAL": "Dent de pierre runique excellente",
+  "T3_ALCHEMY_RARE_EAGLE": "Plume de l'aube résistante",
+  "T5_ALCHEMY_RARE_EAGLE": "Plume de l'aube délicate",
+  "T7_ALCHEMY_RARE_EAGLE": "Plume de l'aube excellente",
+  "T1_ALCHEMY_COMMON": "Restes d'animaux rares",
+  "T4_ALCHEMY_RARE_DRAGONAREA": "Sang de Dragon dilué",
+  "T6_ALCHEMY_RARE_DRAGONAREA": "Sang de Dragon",
+  "T8_ALCHEMY_RARE_DRAGONAREA": "Sang de Dragon puissant",
+  "T1_ALCHEMY_EXTRACT_LEVEL1": "Extrait arcanique de base",
+  "T1_ALCHEMY_EXTRACT_LEVEL2": "Extrait arcanique raffiné",
+  "T1_ALCHEMY_EXTRACT_LEVEL3": "Extrait arcanique pur"
+ }
+}

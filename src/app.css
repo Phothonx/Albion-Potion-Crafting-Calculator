@@ -1,0 +1,33 @@
+:root {
+  color-scheme: dark;
+  --bg: #121211;
+  --panel: #1a1a19;
+  --line: #2f2f2c;
+  --text: #f4f4f2;
+  --muted: #a9a89f;
+  --accent: #3987e5;
+  --good: #2fbf2f;
+  --warn: #fab219;
+  --bad: #e66767;
+  font: 14px/1.45 system-ui, sans-serif;
+}
+body { margin: 0; background: var(--bg); color: var(--text); }
+#app { padding: 12px; display: grid; gap: 12px; }
+main { display: grid; gap: 12px; }
+.panel { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 12px; min-width: 0; }
+h1, h2, h3 { margin: 0; font-weight: 600; }
+h3 { margin: 16px 0 6px; font-size: 15px; }
+table { border-collapse: collapse; width: 100%; }
+th, td { padding: 4px 8px; border-bottom: 1px solid var(--line); text-align: left; white-space: nowrap; }
+th { color: var(--muted); font-weight: 500; }
+.num { text-align: right; font-variant-numeric: tabular-nums; }
+img { width: 32px; height: 32px; vertical-align: middle; }
+input, select, button { font: inherit; color: inherit; background: var(--bg); border: 1px solid var(--line); border-radius: 4px; padding: 3px 6px; }
+input[type='number'] { width: 80px; }
+button { cursor: pointer; }
+button:disabled { opacity: 0.6; }
+.scroll { overflow-x: auto; }
+.muted { color: var(--muted); }
+.good, .fresh { color: var(--good); }
+.old { color: var(--warn); }
+.bad, .stale { color: var(--bad); }

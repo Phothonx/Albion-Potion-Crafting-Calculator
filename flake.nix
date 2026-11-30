@@ -1,5 +1,5 @@
 {
-  description = "Basic python devshell";
+  description = "Albion potion calculator devshell";
 
   inputs = {
     # should be declared in USER registry with the nixos option:
@@ -32,18 +32,7 @@
   in {
     devShells = forEachSystem (pkgs: {
       default = pkgs.mkShell {
-        # if package not in nixpkgs: https://github.com/nix-community/pip2nix
-        # ex: nix run github:nix-community/pip2nix -- generate
-        # or directly builPythonPackage
-        venvDir = ".venv";
-        packages = [
-          (pkgs.python3.withPackages (p:
-            with p; [
-              requests
-              nicegui
-              matplotlib
-            ]))
-        ];
+        packages = [pkgs.nodejs_24];
       };
     });
   };
