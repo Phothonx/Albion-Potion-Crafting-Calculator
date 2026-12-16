@@ -8,7 +8,8 @@
     "preview": "vite preview",
     "check": "svelte-check",
     "test": "vitest run",
-    "update-recipes": "node scripts/update-recipes.ts"
+    "update-recipes": "node scripts/update-recipes.ts",
+    "deploy": "sh scripts/deploy.sh"
   },
   "devDependencies": {
     "@sveltejs/vite-plugin-svelte": "^7.3.0",
